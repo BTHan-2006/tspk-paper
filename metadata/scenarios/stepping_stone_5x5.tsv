@@ -1,0 +1,5 @@
+scenario	n_demes	grid_shape	n_dip_per_deme	n_dip_total	sequence_length_bp	recomb_rate_per_bp	mut_rate_per_bp	split_generations	migration_schedule	note
+split100	25	5x5	50	1250	30000000	1e-8	1.25e-8	100	constant m=0.01 four-neighbour stepping-stone	recent split
+split200	25	5x5	50	1250	30000000	1e-8	1.25e-8	200	constant m=0.01 four-neighbour stepping-stone	intermediate split
+split500	25	5x5	50	1250	30000000	1e-8	1.25e-8	500	constant m=0.01 four-neighbour stepping-stone	older split
+multiepoch	25	5x5	50	1250	30000000	1e-8	1.25e-8	1500	m=0.002 for [0,100); m=0.05 for [100,400); m=0.01 for [400,1500)	non-stationary migration

@@ -1,0 +1,5 @@
+label	first_bp	last_bp	note
+base_1_5mb	1	5000000	start_5mb
+front	12000001	17000000	front_5mb
+middle	100000001	105000000	middle_5mb
+tail_near	235000001	240000000	near_tail_5mb_not_last

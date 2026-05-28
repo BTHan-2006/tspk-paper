@@ -1,0 +1,23 @@
+name: tspk-paper
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12.11
+  - numpy=2.2.6
+  - tqdm=4.67.1
+  - msprime=1.3.4
+  - tsinfer=0.4.1
+  - plink2=2.0.0a.6.9
+  - bcftools=1.19
+  - pip
+  - pip:
+      - pandas==2.3.2
+      - scipy==1.16.1
+      - matplotlib==3.10.6
+      - pyyaml==6.0.2
+      - tskit==1.0.0
+      - tsdate==0.2.4
+      - egrm==0.1
+      - scikit-learn==1.7.2
+      - umap-learn==0.5.9.post2

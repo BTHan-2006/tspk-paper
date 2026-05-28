@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Local outputs
+Results/
+results/
+outputs/
+tmp/
+temp/
+*.tmp
+examples/tiny_simulation/output/
+examples/tiny_simulation/output_smoke/
+
+# Large binary data
+*.bcf
+*.csi
+*.vcf.gz
+*.trees
+*.tsz
+*.anc
+*.anc.gz
+*.mut
+*.mut.gz
+*.dist
+*.npz
+*.npy
+
+# Keep empty directories tracked
+!.gitkeep
